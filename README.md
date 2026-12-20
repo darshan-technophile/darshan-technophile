@@ -100,7 +100,7 @@ const darshan = {
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,kt,html,css,c&theme=dark" alt="Python, TypeScript, JavaScript, Kotlin, HTML, CSS, C"/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,kotlin,html,css,c&theme=dark" alt="Python, TypeScript, JavaScript, Kotlin, HTML, CSS, C"/>
 
 **Frameworks & runtimes**
 
