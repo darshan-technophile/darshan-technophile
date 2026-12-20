@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="42" viewBox="0 0 1200 42" role="img" aria-label="">
+<style>
+  .wave { animation: slide 5s linear infinite; }
+  @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-200px); } }
+  .dot { animation: travel 6s ease-in-out infinite alternate; }
+  @keyframes travel { from { transform: translateX(0); } to { transform: translateX(1120px); } }
+</style>
+<defs>
+  <linearGradient id="g" x1="0" x2="1">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+  </linearGradient>
+  <clipPath id="c"><rect width="1200" height="42"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <g class="wave" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" opacity=".9">
+    <path d="M0 21 Q50 2 100 21 T200 21 T300 21 T400 21 T500 21 T600 21 T700 21 T800 21 T900 21 T1000 21 T1100 21 T1200 21 T1300 21 T1400 21"/>
+  </g>
+  <circle class="dot" cx="40" cy="21" r="6" fill="#facc15"/>
+  <circle class="dot" cx="40" cy="21" r="13" fill="#facc15" opacity=".25"/>
+</g>
+</svg>

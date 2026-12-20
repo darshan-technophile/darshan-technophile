@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="248" viewBox="0 0 560 248" role="img" aria-label="🖊️ PEN WARRIORS">
+<style>
+  .border { stroke-dasharray: 150 42; animation: march 3.6s linear infinite; }
+  @keyframes march { to { stroke-dashoffset: -384; } }
+  .eq { transform-box: fill-box; transform-origin: 50% 100%; animation: eq 1s ease-in-out infinite alternate; }
+  @keyframes eq { from { transform: scaleY(.22); } to { transform: scaleY(1); } }
+  .float { animation: float 3.4s ease-in-out infinite alternate; }
+  @keyframes float { from { transform: translateY(0) rotate(0deg); } to { transform: translateY(-13px) rotate(4deg); } }
+  .flow { animation: flow 1.5s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -32; } }
+  .radar { transform-box: fill-box; transform-origin: center; animation: radar 3s ease-out infinite; opacity:0; }
+  @keyframes radar { 0% { transform: scale(.4); opacity:.95; } 100% { transform: scale(3.1); opacity:0; } }
+  .spin-slow { transform-box: fill-box; transform-origin: center; animation: spin 14s linear infinite; }
+  .spin-rev { transform-box: fill-box; transform-origin: center; animation: spinr 9s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes spinr { to { transform: rotate(-360deg); } }
+  .glow { animation: glow 4.5s ease-in-out infinite alternate; }
+  .swing { transform-box: fill-box; transform-origin: 50% 0%; animation: swing 2.2s ease-in-out infinite alternate; }
+  @keyframes swing { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+  .punch { animation: punch 1.15s ease-in-out infinite alternate; }
+  @keyframes punch { from { transform: translateX(0); } to { transform: translateX(26px); } }
+  .flame { transform-box: fill-box; transform-origin: 50% 0%; animation: flame .32s ease-in-out infinite alternate; }
+  @keyframes flame { from { transform: scaleY(.72); } to { transform: scaleY(1.18); } }
+  .tw2 { animation: tw2 1.8s ease-in-out infinite; }
+  @keyframes tw2 { 0%,100% { opacity:.25; } 50% { opacity:1; } }
+  @keyframes glow { from { opacity:.45; } to { opacity:.95; } }
+</style>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="#f472b6" stop-opacity=".34"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="560" height="248" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="560" height="248" fill="#0d1117"/>
+  <circle class="glow" cx="500" cy="30" r="210" fill="url(#halo)"/>
+  <rect x="0" y="0" width="7" height="248" fill="url(#g)"/>
+  <g class="float"><rect x="448" y="118" width="14" height="92" rx="7" fill="#f472b6" transform="rotate(28 455 164)"/><polygon points="486,196 498,222 474,208" fill="#22d3ee"/></g><g class="float" style="animation-delay:.7s"><rect x="500" y="118" width="14" height="92" rx="7" fill="#22d3ee" transform="rotate(-28 507 164)"/><polygon points="476,196 464,222 488,208" fill="#f472b6"/></g><text x="482" y="128" text-anchor="middle" font-size="30" fill="#facc15">✦</text>
+  <text x="34" y="58" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing=".5" fill="#e6edf3">🖊️ PEN WARRIORS</text>
+  <text x="34" y="104" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="19" fill="#c9d1d9">The classroom pen fight,</text>
+<text x="34" y="131" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="19" fill="#c9d1d9">digitised — cyberpunk arena.</text>
+<text x="34" y="158" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="19" fill="#c9d1d9">Ring them out or break them.</text>
+
+  <text x="34" y="222" font-family="ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16.5" fill="#f472b6">HTML · Canvas · Physics</text>
+  <text x="526" y="44" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#22d3ee">● GAME</text>
+</g>
+<rect x="1.5" y="1.5" width="557" height="245" rx="16" fill="none" stroke="#30363d" stroke-width="2"/><rect class="border" x="1.5" y="1.5" width="557" height="245" rx="16" fill="none" stroke="url(#g)" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Thanks for stopping by">
+<style>
+  .w1 { animation: slide 7s linear infinite; }
+  .w2 { animation: slide 11s linear infinite reverse; }
+  @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-300px); } }
+  .bob { animation: bob 2.6s ease-in-out infinite alternate; }
+  @keyframes bob { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+</style>
+<defs>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  <clipPath id="c"><rect width="1200" height="150" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="1200" height="150" fill="#0d1117"/>
+  <g class="w2" fill="url(#g)" opacity=".22">
+    <path d="M0 96 Q75 62 150 96 T300 96 T450 96 T600 96 T750 96 T900 96 T1050 96 T1200 96 T1350 96 T1500 96 V150 H0 Z"/>
+  </g>
+  <g class="w1" fill="url(#g)" opacity=".38">
+    <path d="M0 112 Q75 82 150 112 T300 112 T450 112 T600 112 T750 112 T900 112 T1050 112 T1200 112 T1350 112 T1500 112 V150 H0 Z"/>
+  </g>
+  <text class="bob" x="600" y="58" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e6edf3">⭐ star something · 🍴 fork something · 💬 say hi</text>
+  <text x="600" y="86" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="17" fill="#8b949e">old bio said “too lazy to add stuff” — so I automated the stuff.</text>
+</g>
+<rect x="1" y="1" width="1198" height="148" rx="16" fill="none" stroke="#30363d"/>
+</svg>
