@@ -22,16 +22,16 @@ def write(name, svg):
 # ---------------------------------------------------------------- header
 def header():
     roles = [
-        "building apps big tech paywalls",
+        "building agents, tools &amp; games",
         "AI researcher — LLMs · RAG · computer vision",
-        "shipping games, tools &amp; assistive tech",
+        "KaiOS · Linux · Android · web — whatever it takes",
         "17 · Grade 12 · Chennai, India",
     ]
     role_texts = ""
     for i, r in enumerate(roles):
         role_texts += f'<text class="role r{i}" x="106" y="196" font-family="{MONO}" font-size="25" fill="#c9d1d9">{r}</text>\n'
     # ticker content repeated for seamless marquee
-    tick = "UNWALLED ✦ KAICLAW ✦ STILLPAD ✦ F90M DECK ✦ BIOVERSE HUB ✦ VOXEL MAYHEM ✦ AURANAV ✦ "
+    tick = "KAICLAW ✦ STILLPAD ✦ F90M DECK ✦ BIOVERSE HUB ✦ UNWALLED ✦ VOXEL MAYHEM ✦ SIGHTLINE ✦ "
     stars = ""
     random.seed(7)
     for _ in range(46):
@@ -63,7 +63,7 @@ def header():
   .pulse {{ transform-origin: 1018px 150px; animation: pulse 3.4s ease-in-out infinite; }}
   @keyframes pulse {{ 0%,100% {{ transform: scale(1); }} 50% {{ transform: scale(1.055); }} }}
   .ticker {{ animation: marquee 32s linear infinite; }}
-  @keyframes marquee {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-1312px); }} }}
+  @keyframes marquee {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-1344px); }} }}
   .scan {{ animation: scan 7s ease-in-out infinite alternate; }}
   @keyframes scan {{ from {{ transform: translateX(-260px); }} to {{ transform: translateX(1300px); }} }}
   .eq {{ transform-box: fill-box; transform-origin: 50% 100%; animation: eq 1.1s ease-in-out infinite alternate; }}
@@ -101,7 +101,7 @@ def header():
   <text x="72" y="196" font-family="{MONO}" font-size="25" fill="#58a6ff">&gt;</text>
   {role_texts}
   <rect class="cursor" x="72" y="216" width="13" height="26" fill="#22d3ee"/>
-  <text x="96" y="238" font-family="{MONO}" font-size="20" fill="#8b949e">currently: unwalled 🎧 · kaiclaw 🦞 · stillpad 🖱️</text>
+  <text x="96" y="238" font-family="{MONO}" font-size="20" fill="#8b949e">currently: agents on keypad phones 🦞 · Linux touchpads 🖱️</text>
 
   <!-- monogram core -->
   <circle class="ring" cx="1018" cy="150" r="104" fill="none" stroke="#22d3ee" stroke-opacity=".55" stroke-width="2" stroke-dasharray="10 14"/>
@@ -124,7 +124,7 @@ def header():
   <line x1="0" y1="308" x2="1200" y2="308" stroke="url(#nameg)" stroke-width="2"/>
   <g class="ticker" font-family="{MONO}" font-size="21" letter-spacing="3" fill="#c9d1d9">
     <text x="0" y="342">{tick}</text>
-    <text x="1312" y="342">{tick}</text>
+    <text x="1344" y="342">{tick}</text>
   </g>
 </g>
 <rect width="1198" height="358" x="1" y="1" rx="18" fill="none" stroke="#30363d"/>
