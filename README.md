@@ -50,12 +50,13 @@ const darshan = {
 <a href="https://github.com/darshan-technophile/stillpad"><img src="./assets/card-stillpad.svg" width="49%" alt="Stillpad — Magic Mouse as a Linux touchpad"/></a>
 <a href="https://bioversehub.vercel.app"><img src="./assets/card-bioverse.svg" width="49%" alt="BioVerse Hub — NCERT Biology 3D models and notes"/></a>
 <a href="https://unwalled.vercel.app"><img src="./assets/card-unwalled.svg" width="49%" alt="Unwalled — music without paywalls"/></a>
-<a href="https://voxel-mayhem.vercel.app"><img src="./assets/card-voxel.svg" width="49%" alt="VOXEL MAYHEM — Neon City Chaos"/></a>
 <a href="https://sightline-alpha-six.vercel.app"><img src="./assets/card-sightline.svg" width="49%" alt="Sightline — local P2P sharing"/></a>
 <a href="https://github.com/darshan-technophile/f90m-deck"><img src="./assets/card-f90mdeck.svg" width="49%" alt="F90M Deck — desk deck for the Jio F90M"/></a>
-<a href="https://neonwallball.vercel.app"><img src="./assets/card-neonwallball.svg" width="49%" alt="Neon Wall Ball — AR browser game"/></a>
+<a href="https://voxel-mayhem.vercel.app"><img src="./assets/card-voxel.svg" width="49%" alt="VOXEL MAYHEM — Neon City Chaos"/></a>
+<img src="./assets/card-camstride.svg" width="49%" alt="CamStride — 3D cardio runner controlled by MediaPipe pose tracking"/>
 <a href="https://spacegame-cyan.vercel.app"><img src="./assets/card-spacegame.svg" width="49%" alt="Spacegame — pose-controlled spaceship"/></a>
 <a href="https://boxing-game-beta.vercel.app"><img src="./assets/card-boxing.svg" width="49%" alt="Boxing Game — punch with your real arms"/></a>
+<a href="https://neonwallball.vercel.app"><img src="./assets/card-neonwallball.svg" width="49%" alt="Neon Wall Ball — AR browser game"/></a>
 <a href="https://penwarriors.vercel.app"><img src="./assets/card-penwarriors.svg" width="49%" alt="Pen Warriors — cyberpunk pen fight arena"/></a>
 <a href="https://voxel-invaders.vercel.app"><img src="./assets/card-invaders.svg" width="49%" alt="Voxel Invaders"/></a>
 <a href="https://ar-dartboard.vercel.app"><img src="./assets/card-dartboard.svg" width="49%" alt="AR Dartboard"/></a>
@@ -71,12 +72,13 @@ const darshan = {
 | 🖱️ **Stillpad** | Use an Apple Magic Mouse stationary as a touchpad on Linux — taps, drag, scroll, pinch zoom, swipes, GTK settings + tray | [Repo](https://github.com/darshan-technophile/stillpad) |
 | 🧬 **BioVerse Hub** | NCERT Biology Classes 10–12 — 38 labelled 3D models with Smartboard Mode, notes for all 37 chapters. Built by Hashim Amaan, co-created by me (modules & notes) | [Site](https://bioversehub.vercel.app) · [Repo](https://github.com/darshan-technophile/bioverse-hub) |
 | 🎧 **Unwalled** | Music without paywalls — background play, downloads, playlist import. Android + Linux/Raspberry Pi | [Site](https://unwalled.vercel.app) · [Android](https://github.com/darshan-technophile/Unwalled-mobile) · [Desktop](https://github.com/darshan-technophile/unwalled) |
-| 🧊 **VOXEL MAYHEM** | Cyberpunk/GTA voxel sandbox in the browser — drivable cars, cops, missions, a whole neon city | [Play it](https://voxel-mayhem.vercel.app) |
 | 🛰️ **Sightline** | Local P2P screen sharing, file sharing & messaging — no middleman | [Open it](https://sightline-alpha-six.vercel.app) · [Repo](https://github.com/darshan-technophile/sightline) |
 | 📟 **F90M Deck** | Desk deck for the Jio F90M (KaiOS/GerdaOS) — GIF drop from PC, live PC stats, shared todos, remote control | [Repo](https://github.com/darshan-technophile/f90m-deck) |
-| 🏐 **Neon Wall Ball** | AR browser game — draw neon targets on your webcam feed, then physically move to hit them and score | [Play it](https://neonwallball.vercel.app) · [Repo](https://github.com/darshan-technophile/neonwallball) |
+| 🧊 **VOXEL MAYHEM** | Cyberpunk/GTA voxel sandbox in the browser — drivable cars, cops, missions, a whole neon city | [Play it](https://voxel-mayhem.vercel.app) |
+| 🏃 **CamStride** | 3D cardio endless runner controlled by real-time MediaPipe pose tracking (or keyboard) | Repo (private) |
 | 🚀 **Spacegame** | Steer a spaceship with your arms — MediaPipe pose estimation is the controller | [Play it](https://spacegame-cyan.vercel.app) · [Repo](https://github.com/darshan-technophile/spacegame) |
 | 🥊 **Boxing Game** | Punch the bags with your actual arms, tracked by MediaPipe | [Play it](https://boxing-game-beta.vercel.app) · [Repo](https://github.com/darshan-technophile/boxing-game) |
+| 🏐 **Neon Wall Ball** | AR browser game — draw neon targets on your webcam feed, then physically move to hit them and score | [Play it](https://neonwallball.vercel.app) · [Repo](https://github.com/darshan-technophile/neonwallball) |
 | 🖊️ **Pen Warriors** | The classroom pen fight, digitised — cyberpunk arena, ring-out or destruction wins | [Play it](https://penwarriors.vercel.app) · [Repo](https://github.com/darshan-technophile/penwarriors) |
 | 👾 **Voxel Invaders** | Voxel space invaders for the browser | [Play it](https://voxel-invaders.vercel.app) · [Repo](https://github.com/darshan-technophile/voxel-invaders) |
 | 🎯 **AR Dartboard** | A dartboard in augmented reality | [Play it](https://ar-dartboard.vercel.app) · [Repo](https://github.com/darshan-technophile/AR-Dartboard) |

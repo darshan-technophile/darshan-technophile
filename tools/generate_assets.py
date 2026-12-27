@@ -31,7 +31,7 @@ def header():
     for i, r in enumerate(roles):
         role_texts += f'<text class="role r{i}" x="106" y="196" font-family="{MONO}" font-size="25" fill="#c9d1d9">{r}</text>\n'
     # ticker content repeated for seamless marquee
-    tick = "KAICLAW ✦ STILLPAD ✦ BIOVERSE HUB ✦ UNWALLED ✦ VOXEL MAYHEM ✦ SIGHTLINE ✦ F90M DECK ✦ "
+    tick = "KAICLAW ✦ STILLPAD ✦ BIOVERSE HUB ✦ UNWALLED ✦ SIGHTLINE ✦ F90M DECK ✦ VOXEL MAYHEM ✦ "
     stars = ""
     random.seed(7)
     for _ in range(46):
@@ -187,6 +187,8 @@ CARDS = [
      "TypeScript · Firebase · Game", "#34d399", "#a78bfa", "invader", "● GAME"),
     ("card-portal.svg", "🌀 AR PORTAL THINGY", ["Portals to otherworldly", "dimensions, in AR.", "Step through."],
      "JavaScript · Vite · AR", "#a78bfa", "#f472b6", "portal", "● AR"),
+    ("card-camstride.svg", "🏃 CAMSTRIDE", ["3D cardio endless runner", "controlled by real-time", "MediaPipe pose tracking."],
+     "Three.js · MediaPipe · React", "#34d399", "#22d3ee", "runner", "● MEDIAPIPE"),
     ("card-spacegame.svg", "🚀 SPACEGAME", ["Steer a spaceship with your", "arms — pose estimation is", "the controller."],
      "MediaPipe.js · Pose · Webcam", "#58a6ff", "#22d3ee", "rocket", "● PLAYABLE"),
     ("card-boxing.svg", "🥊 BOXING GAME", ["Punch the bags with your", "actual arms. MediaPipe", "tracks every swing."],
@@ -289,6 +291,10 @@ def motif(kind, a, b):
         return (f'<path class="flow" d="M462 100 C 512 128, 452 158, 502 190" fill="none" stroke="{a}" stroke-width="4" stroke-linecap="round"/>'
                 f'<path class="flow" d="M502 100 C 452 128, 512 158, 462 190" fill="none" stroke="{b}" stroke-width="4" stroke-linecap="round"/>'
                 + rungs)
+    if kind == "runner":
+        track = "".join(f'<line class="flow" x1="{424+i*6}" y1="206" x2="{452+i*22}" y2="206" stroke="{a}" stroke-width="4" stroke-linecap="round"/>' for i in range(4))
+        return (track + f'<g class="float"><circle cx="492" cy="112" r="13" fill="{b}"/>'
+                f'<path d="M488 126 L472 158 L448 176 M472 158 L500 172 L522 158 M484 136 L456 150 M484 136 L514 128" fill="none" stroke="{a}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>')
     if kind == "nodes":
         pts = [(438,128),(512,116),(482,168),(528,192),(446,196)]
         links = "".join(f'<line class="flow" x1="{pts[i][0]}" y1="{pts[i][1]}" x2="{pts[j][0]}" y2="{pts[j][1]}" stroke="{a}" stroke-width="2" stroke-dasharray="5 7" opacity=".8"/>'
