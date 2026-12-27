@@ -22,16 +22,16 @@ def write(name, svg):
 # ---------------------------------------------------------------- header
 def header():
     roles = [
+        "agentic AI · LLMs · computer vision",
+        "Linux dev — systems tools &amp; input hacks",
         "building agents, tools &amp; games",
-        "AI researcher — LLMs · RAG · computer vision",
-        "KaiOS · Linux · Android · web — whatever it takes",
         "17 · Grade 12 · Chennai, India",
     ]
     role_texts = ""
     for i, r in enumerate(roles):
         role_texts += f'<text class="role r{i}" x="106" y="196" font-family="{MONO}" font-size="25" fill="#c9d1d9">{r}</text>\n'
     # ticker content repeated for seamless marquee
-    tick = "KAICLAW ✦ STILLPAD ✦ F90M DECK ✦ BIOVERSE HUB ✦ UNWALLED ✦ VOXEL MAYHEM ✦ SIGHTLINE ✦ "
+    tick = "KAICLAW ✦ STILLPAD ✦ BIOVERSE HUB ✦ UNWALLED ✦ VOXEL MAYHEM ✦ SIGHTLINE ✦ F90M DECK ✦ "
     stars = ""
     random.seed(7)
     for _ in range(46):
@@ -101,7 +101,7 @@ def header():
   <text x="72" y="196" font-family="{MONO}" font-size="25" fill="#58a6ff">&gt;</text>
   {role_texts}
   <rect class="cursor" x="72" y="216" width="13" height="26" fill="#22d3ee"/>
-  <text x="96" y="238" font-family="{MONO}" font-size="20" fill="#8b949e">currently: agents on keypad phones 🦞 · Linux touchpads 🖱️</text>
+  <text x="96" y="238" font-family="{MONO}" font-size="20" fill="#8b949e">currently: agentic AI 🦞 · LLMs · computer vision 👁️ · Linux dev 🐧</text>
 
   <!-- monogram core -->
   <circle class="ring" cx="1018" cy="150" r="104" fill="none" stroke="#22d3ee" stroke-opacity=".55" stroke-width="2" stroke-dasharray="10 14"/>
@@ -123,7 +123,7 @@ def header():
   <rect x="0" y="308" width="1200" height="52" fill="#000000" fill-opacity=".38"/>
   <line x1="0" y1="308" x2="1200" y2="308" stroke="url(#nameg)" stroke-width="2"/>
   <g class="ticker" font-family="{MONO}" font-size="21" letter-spacing="3" fill="#c9d1d9">
-    <text x="0" y="342">{tick}</text>
+    <text x="1344" y="342">{tick}</text>
     <text x="1344" y="342">{tick}</text>
   </g>
 </g>

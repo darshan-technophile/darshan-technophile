@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=AI+agents+on+keypad+phones+%F0%9F%A6%9E;Linux+tools+%26+weird+hardware+%F0%9F%96%B1%EF%B8%8F;Games+you+play+with+your+whole+body+%F0%9F%95%B9%EF%B8%8F;Accessibility-first+AI+%F0%9F%91%81%EF%B8%8F;Apps+without+paywalls+%F0%9F%8E%A7" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Agentic+AI+%26+LLMs+%F0%9F%A6%9E;Computer+vision+that+moves+%F0%9F%91%81%EF%B8%8F;Linux+dev+%26+systems+tools+%F0%9F%90%A7;Games+you+play+with+your+whole+body+%F0%9F%95%B9%EF%B8%8F;Accessibility-first+AI+%E2%9C%A8" alt="Typing intro"/>
 
 </div>
 
@@ -18,23 +18,23 @@
 
 ## 🧑‍💻 `$ whoami --verbose`
 
-I'm **Darshan Saravanan** — 17, Grade 12, based in **Chennai, India** 🇮🇳. I build **agents, systems tools, apps and games** — usually on hardware or platforms most people ignore. AI agents on keypad phones, a Magic Mouse turned into a Linux touchpad, assistive AI, and games you play with your whole body.
+I'm **Darshan Saravanan** — 17, Grade 12, based in **Chennai, India** 🇮🇳. I'm into **agentic AI, LLMs, computer vision and Linux development**. I build agent harnesses, vision systems that react to the real world, Linux tools at the input-driver level — and games you play with your whole body.
 
 🏆 **Winner — Viksit Bharat Young Leaders Dialogue 2026**
-🦞 **[KaiClaw](https://github.com/darshan-technophile/KaiClaw)** — an AI agent harness for KaiOS keypad phones
-🖱️ **[Stillpad](https://github.com/darshan-technophile/stillpad)** — Magic Mouse as a Linux touchpad · 📟 **[F90M Deck](https://github.com/darshan-technophile/f90m-deck)** — desk deck for the Jio F90M
-🧠 Into **LLMs, RAG, computer vision & emotion AI**, especially for accessibility
+🦞 **[KaiClaw](https://github.com/darshan-technophile/KaiClaw)** — an agentic AI harness with voice, vision, schedules & tools (yes, it runs on a keypad phone)
+🖱️ **[Stillpad](https://github.com/darshan-technophile/stillpad)** — Linux dev at the evdev/uinput level: Magic Mouse as a touchpad
+🧠 Core interests: **agentic AI, LLMs, computer vision & Linux dev** — especially where they meet accessibility
 🕹️ Also into voxel sandboxes, AR toys, pose estimation and anything that moves on screen
 
 ```ts
 const darshan = {
   name: "Darshan Saravanan",
-  role: "AI Researcher & builder",
+  role: "Agentic AI, CV & Linux developer",
   age: 17,
   location: "Chennai, India",
-  focus: ["AI agents", "KaiOS & Linux systems", "Accessibility", "Games"],
-  currentlyBuilding: "KaiClaw 🦞 + Stillpad 🖱️",
-  stack: ["TypeScript", "Python", "Kotlin", "React", "Three.js", "MediaPipe", "KaiOS", "Linux"],
+  focus: ["Agentic AI", "LLMs", "Computer Vision", "Linux dev"],
+  currentlyBuilding: "AI agents 🦞 + Linux tools 🐧",
+  stack: ["Python", "TypeScript", "Kotlin", "React", "MediaPipe", "Linux", "Three.js"],
   motto: "If it has a screen, it can run my code.",
   status: "Grade 12 student, building in public 🚀",
 };
@@ -48,11 +48,11 @@ const darshan = {
 
 <a href="https://github.com/darshan-technophile/KaiClaw"><img src="./assets/card-kaiclaw.svg" width="49%" alt="KaiClaw — AI agent on a keypad phone"/></a>
 <a href="https://github.com/darshan-technophile/stillpad"><img src="./assets/card-stillpad.svg" width="49%" alt="Stillpad — Magic Mouse as a Linux touchpad"/></a>
-<a href="https://github.com/darshan-technophile/f90m-deck"><img src="./assets/card-f90mdeck.svg" width="49%" alt="F90M Deck — desk deck for the Jio F90M"/></a>
 <a href="https://bioversehub.vercel.app"><img src="./assets/card-bioverse.svg" width="49%" alt="BioVerse Hub — NCERT Biology 3D models and notes"/></a>
 <a href="https://unwalled.vercel.app"><img src="./assets/card-unwalled.svg" width="49%" alt="Unwalled — music without paywalls"/></a>
 <a href="https://voxel-mayhem.vercel.app"><img src="./assets/card-voxel.svg" width="49%" alt="VOXEL MAYHEM — Neon City Chaos"/></a>
 <a href="https://sightline-alpha-six.vercel.app"><img src="./assets/card-sightline.svg" width="49%" alt="Sightline — local P2P sharing"/></a>
+<a href="https://github.com/darshan-technophile/f90m-deck"><img src="./assets/card-f90mdeck.svg" width="49%" alt="F90M Deck — desk deck for the Jio F90M"/></a>
 <a href="https://neonwallball.vercel.app"><img src="./assets/card-neonwallball.svg" width="49%" alt="Neon Wall Ball — AR browser game"/></a>
 <a href="https://spacegame-cyan.vercel.app"><img src="./assets/card-spacegame.svg" width="49%" alt="Spacegame — pose-controlled spaceship"/></a>
 <a href="https://boxing-game-beta.vercel.app"><img src="./assets/card-boxing.svg" width="49%" alt="Boxing Game — punch with your real arms"/></a>
@@ -69,11 +69,11 @@ const darshan = {
 |---|---|---|
 | 🦞 **KaiClaw** | An AI agent harness for KaiOS keypad phones — voice notes, camera vision, schedules, memory & tools, running on the phone itself | [Repo](https://github.com/darshan-technophile/KaiClaw) |
 | 🖱️ **Stillpad** | Use an Apple Magic Mouse stationary as a touchpad on Linux — taps, drag, scroll, pinch zoom, swipes, GTK settings + tray | [Repo](https://github.com/darshan-technophile/stillpad) |
-| 📟 **F90M Deck** | Desk deck for the Jio F90M (KaiOS/GerdaOS) — GIF drop from PC, live PC stats, shared todos, remote control | [Repo](https://github.com/darshan-technophile/f90m-deck) |
 | 🧬 **BioVerse Hub** | NCERT Biology Classes 10–12 — 38 labelled 3D models with Smartboard Mode, notes for all 37 chapters. Built by Hashim Amaan, co-created by me (modules & notes) | [Site](https://bioversehub.vercel.app) · [Repo](https://github.com/darshan-technophile/bioverse-hub) |
 | 🎧 **Unwalled** | Music without paywalls — background play, downloads, playlist import. Android + Linux/Raspberry Pi | [Site](https://unwalled.vercel.app) · [Android](https://github.com/darshan-technophile/Unwalled-mobile) · [Desktop](https://github.com/darshan-technophile/unwalled) |
 | 🧊 **VOXEL MAYHEM** | Cyberpunk/GTA voxel sandbox in the browser — drivable cars, cops, missions, a whole neon city | [Play it](https://voxel-mayhem.vercel.app) |
 | 🛰️ **Sightline** | Local P2P screen sharing, file sharing & messaging — no middleman | [Open it](https://sightline-alpha-six.vercel.app) · [Repo](https://github.com/darshan-technophile/sightline) |
+| 📟 **F90M Deck** | Desk deck for the Jio F90M (KaiOS/GerdaOS) — GIF drop from PC, live PC stats, shared todos, remote control | [Repo](https://github.com/darshan-technophile/f90m-deck) |
 | 🏐 **Neon Wall Ball** | AR browser game — draw neon targets on your webcam feed, then physically move to hit them and score | [Play it](https://neonwallball.vercel.app) · [Repo](https://github.com/darshan-technophile/neonwallball) |
 | 🚀 **Spacegame** | Steer a spaceship with your arms — MediaPipe pose estimation is the controller | [Play it](https://spacegame-cyan.vercel.app) · [Repo](https://github.com/darshan-technophile/spacegame) |
 | 🥊 **Boxing Game** | Punch the bags with your actual arms, tracked by MediaPipe | [Play it](https://boxing-game-beta.vercel.app) · [Repo](https://github.com/darshan-technophile/boxing-game) |
@@ -122,7 +122,7 @@ const darshan = {
 
 **AI / ML**
 
-<img src="https://img.shields.io/badge/AI_Agents-fb923c?style=for-the-badge&labelColor=0d1117" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/Agentic_AI-fb923c?style=for-the-badge&labelColor=0d1117" alt="Agentic AI"/>
 <img src="https://img.shields.io/badge/Cloudflare_Workers_AI-f48120?style=for-the-badge&labelColor=0d1117" alt="Cloudflare Workers AI"/>
 <img src="https://img.shields.io/badge/LLMs-22d3ee?style=for-the-badge&labelColor=0d1117" alt="LLMs"/>
 <img src="https://img.shields.io/badge/Computer_Vision-f472b6?style=for-the-badge&labelColor=0d1117" alt="Computer Vision"/>
@@ -132,8 +132,7 @@ const darshan = {
 
 **Platforms & systems**
 
-<img src="https://img.shields.io/badge/KaiOS_%2F_GerdaOS-6f02b5?style=for-the-badge&labelColor=0d1117" alt="KaiOS / GerdaOS"/>
-<img src="https://img.shields.io/badge/Linux_Input_(evdev%2Fuinput)-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Linux Input (evdev/uinput)"/>
+<img src="https://img.shields.io/badge/Linux_Dev_(evdev%2Fuinput)-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Linux Dev (evdev/uinput)"/>
 <img src="https://img.shields.io/badge/Android-34d399?style=for-the-badge&labelColor=0d1117" alt="Android"/>
 <img src="https://img.shields.io/badge/WebRTC-58a6ff?style=for-the-badge&labelColor=0d1117" alt="WebRTC"/>
 <img src="https://img.shields.io/badge/Pose_Estimation-f472b6?style=for-the-badge&labelColor=0d1117" alt="Pose Estimation"/>
@@ -164,10 +163,11 @@ const darshan = {
 
 ## 🌱 Currently
 
-- 🦞 Teaching a keypad phone to be an AI agent (**KaiClaw**) and a Magic Mouse to be a touchpad (**Stillpad**)
-- 🧠 Exploring **assistive AI** — LLMs + vision that actually help people
+- 🦞 Building **agentic AI** systems — agent loops, tool use, voice & vision (**KaiClaw**)
+- 🐧 **Linux dev** — input drivers and systems tools (**Stillpad**)
+- 👁️ **Computer vision** — pose estimation, tracking, and AI that sees the real world
 - 🎓 Surviving Grade 12 while shipping side projects at unreasonable hours
-- 💬 Ask me about **AI agents, KaiOS/GerdaOS, Linux input hacks, MediaPipe, or Raspberry Pi builds**
+- 💬 Ask me about **agentic AI, LLMs, computer vision, or Linux dev**
 - ⚡ Fun fact: my old bio said *“too lazy to add stuff”* — this profile is the rebuttal
 
 <div align="center">
