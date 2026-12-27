@@ -31,7 +31,7 @@ def header():
     for i, r in enumerate(roles):
         role_texts += f'<text class="role r{i}" x="106" y="196" font-family="{MONO}" font-size="25" fill="#c9d1d9">{r}</text>\n'
     # ticker content repeated for seamless marquee
-    tick = "UNWALLED ✦ VOXEL MAYHEM ✦ NEON WALL BALL ✦ AURANAV ✦ PROJEKT S.A.N.A ✦ SIGHTLINE ✦ POSE ESTIMATION ✦ "
+    tick = "UNWALLED ✦ KAICLAW ✦ STILLPAD ✦ F90M DECK ✦ BIOVERSE HUB ✦ VOXEL MAYHEM ✦ AURANAV ✦ "
     stars = ""
     random.seed(7)
     for _ in range(46):
@@ -63,7 +63,7 @@ def header():
   .pulse {{ transform-origin: 1018px 150px; animation: pulse 3.4s ease-in-out infinite; }}
   @keyframes pulse {{ 0%,100% {{ transform: scale(1); }} 50% {{ transform: scale(1.055); }} }}
   .ticker {{ animation: marquee 32s linear infinite; }}
-  @keyframes marquee {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-1578px); }} }}
+  @keyframes marquee {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-1312px); }} }}
   .scan {{ animation: scan 7s ease-in-out infinite alternate; }}
   @keyframes scan {{ from {{ transform: translateX(-260px); }} to {{ transform: translateX(1300px); }} }}
   .eq {{ transform-box: fill-box; transform-origin: 50% 100%; animation: eq 1.1s ease-in-out infinite alternate; }}
@@ -101,7 +101,7 @@ def header():
   <text x="72" y="196" font-family="{MONO}" font-size="25" fill="#58a6ff">&gt;</text>
   {role_texts}
   <rect class="cursor" x="72" y="216" width="13" height="26" fill="#22d3ee"/>
-  <text x="96" y="238" font-family="{MONO}" font-size="20" fill="#8b949e">currently: unwalled 🎧 — premium features, free</text>
+  <text x="96" y="238" font-family="{MONO}" font-size="20" fill="#8b949e">currently: unwalled 🎧 · kaiclaw 🦞 · stillpad 🖱️</text>
 
   <!-- monogram core -->
   <circle class="ring" cx="1018" cy="150" r="104" fill="none" stroke="#22d3ee" stroke-opacity=".55" stroke-width="2" stroke-dasharray="10 14"/>
@@ -124,7 +124,7 @@ def header():
   <line x1="0" y1="308" x2="1200" y2="308" stroke="url(#nameg)" stroke-width="2"/>
   <g class="ticker" font-family="{MONO}" font-size="21" letter-spacing="3" fill="#c9d1d9">
     <text x="0" y="342">{tick}</text>
-    <text x="1578" y="342">{tick}</text>
+    <text x="1312" y="342">{tick}</text>
   </g>
 </g>
 <rect width="1198" height="358" x="1" y="1" rx="18" fill="none" stroke="#30363d"/>
@@ -161,6 +161,14 @@ CARDS = [
     # file, title, tagline lines, tech, accent1, accent2, motif, badge
     ("card-unwalled.svg", "🎧 UNWALLED", ["Music without paywalls.", "Premium features — free. Android,", "Linux &amp; Raspberry Pi."],
      "Kotlin · Tauri · TypeScript", "#22d3ee", "#34d399", "eq", "● LIVE"),
+    ("card-kaiclaw.svg", "🦞 KAICLAW", ["An AI agent that lives on a", "keypad phone — voice, vision,", "schedules &amp; tools on KaiOS."],
+     "KaiOS · ES5 · Cloudflare Workers AI", "#fb923c", "#ef4444", "claw", "● NEW"),
+    ("card-stillpad.svg", "🖱️ STILLPAD", ["Your Magic Mouse, stationary —", "a full touchpad on Linux.", "Taps, swipes &amp; pinch zoom."],
+     "Python · evdev · uinput · GTK", "#58a6ff", "#34d399", "pad", "● NEW"),
+    ("card-f90mdeck.svg", "📟 F90M DECK", ["A desk deck for the Jio F90M —", "GIF drop, live PC stats,", "shared todos &amp; remote control."],
+     "KaiOS · GerdaOS · Python", "#facc15", "#fb923c", "phone", "● NEW"),
+    ("card-bioverse.svg", "🧬 BIOVERSE HUB", ["NCERT Biology, Classes 10–12 —", "38 labelled 3D models, notes", "for all 37 chapters."],
+     "React · 3D models · Smartboard Mode", "#34d399", "#a78bfa", "dna", "● CO-CREATED"),
     ("card-voxel.svg", "🧊 VOXEL MAYHEM", ["Neon City Chaos — a cyberpunk", "GTA-style voxel sandbox in", "the browser. Drive. Rampage."],
      "JavaScript · Canvas · Web Audio", "#f472b6", "#facc15", "cubes", "● PLAYABLE"),
     ("card-neonwallball.svg", "🏐 NEON WALL BALL", ["AR browser game — draw neon", "targets on your webcam feed,", "then physically hit them."],
@@ -260,6 +268,27 @@ def motif(kind, a, b):
                 f'<rect x="478" y="146" width="44" height="10" fill="{b}"/></g>'
                 f'<g class="punch"><circle cx="442" cy="158" r="24" fill="{b}"/>'
                 f'<rect x="414" y="146" width="18" height="24" rx="6" fill="{a}"/></g>')
+    if kind == "claw":
+        return (f'<g class="float"><circle cx="482" cy="168" r="30" fill="{a}"/>'
+                f'<circle cx="470" cy="158" r="5" fill="#0d1117"/><circle cx="494" cy="158" r="5" fill="#0d1117"/>'
+                f'<path d="M452 150 Q414 128 424 100 Q448 104 456 128" fill="none" stroke="{b}" stroke-width="9" stroke-linecap="round"/>'
+                f'<path d="M512 150 Q550 128 540 100 Q516 104 508 128" fill="none" stroke="{b}" stroke-width="9" stroke-linecap="round"/>'
+                f'<path d="M462 140 Q452 112 438 104 M502 140 Q512 112 526 104" fill="none" stroke="{a}" stroke-width="4" stroke-linecap="round"/></g>')
+    if kind == "pad":
+        trail = "".join(f'<circle cx="{452+i*17}" cy="{196-i*13}" r="{4+i}" fill="{b}" opacity="{0.35+i*0.16:.2f}"/>' for i in range(4))
+        return (f'<rect x="428" y="104" width="112" height="104" rx="52" fill="none" stroke="{a}" stroke-width="4"/>'
+                f'<path class="flow" d="M448 192 C 472 150, 496 168, 520 128" fill="none" stroke="{b}" stroke-width="3.5" stroke-dasharray="6 8" stroke-linecap="round"/>'
+                + trail)
+    if kind == "phone":
+        keys = "".join(f'<circle cx="{462+c*20}" cy="{168+r*17}" r="5" fill="{a if (r+c)%2==0 else b}"/>' for r in range(3) for c in range(3))
+        return (f'<g class="float"><rect x="444" y="96" width="76" height="122" rx="14" fill="none" stroke="{a}" stroke-width="4"/>'
+                f'<rect x="456" y="110" width="52" height="38" rx="6" fill="{b}" opacity=".75"/>'
+                + keys + '</g>')
+    if kind == "dna":
+        rungs = "".join(f'<line x1="{462+ (18 if i%2 else -2)}" y1="{108+i*17}" x2="{502-(18 if i%2 else -2)}" y2="{108+i*17}" stroke="{b}" stroke-width="3" opacity=".8"/>' for i in range(6))
+        return (f'<path class="flow" d="M462 100 C 512 128, 452 158, 502 190" fill="none" stroke="{a}" stroke-width="4" stroke-linecap="round"/>'
+                f'<path class="flow" d="M502 100 C 452 128, 512 158, 462 190" fill="none" stroke="{b}" stroke-width="4" stroke-linecap="round"/>'
+                + rungs)
     if kind == "nodes":
         pts = [(438,128),(512,116),(482,168),(528,192),(446,196)]
         links = "".join(f'<line class="flow" x1="{pts[i][0]}" y1="{pts[i][1]}" x2="{pts[j][0]}" y2="{pts[j][1]}" stroke="{a}" stroke-width="2" stroke-dasharray="5 7" opacity=".8"/>'
