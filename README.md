@@ -53,7 +53,7 @@ const darshan = {
 <a href="https://sightline-alpha-six.vercel.app"><img src="./assets/card-sightline.svg" width="49%" alt="Sightline — local P2P sharing"/></a>
 <a href="https://github.com/darshan-technophile/f90m-deck"><img src="./assets/card-f90mdeck.svg" width="49%" alt="F90M Deck — desk deck for the Jio F90M"/></a>
 <a href="https://voxel-mayhem.vercel.app"><img src="./assets/card-voxel.svg" width="49%" alt="VOXEL MAYHEM — Neon City Chaos"/></a>
-<img src="./assets/card-camstride.svg" width="49%" alt="CamStride — 3D cardio runner controlled by MediaPipe pose tracking"/>
+<a href="https://camstride.vercel.app"><img src="./assets/card-camstride.svg" width="49%" alt="CamStride — 3D cardio runner controlled by MediaPipe pose tracking"/></a>
 <a href="https://spacegame-cyan.vercel.app"><img src="./assets/card-spacegame.svg" width="49%" alt="Spacegame — pose-controlled spaceship"/></a>
 <a href="https://boxing-game-beta.vercel.app"><img src="./assets/card-boxing.svg" width="49%" alt="Boxing Game — punch with your real arms"/></a>
 <a href="https://neonwallball.vercel.app"><img src="./assets/card-neonwallball.svg" width="49%" alt="Neon Wall Ball — AR browser game"/></a>
@@ -75,7 +75,7 @@ const darshan = {
 | 🛰️ **Sightline** | Local P2P screen sharing, file sharing & messaging — no middleman | [Open it](https://sightline-alpha-six.vercel.app) · [Repo](https://github.com/darshan-technophile/sightline) |
 | 📟 **F90M Deck** | Desk deck for the Jio F90M (KaiOS/GerdaOS) — GIF drop from PC, live PC stats, shared todos, remote control | [Repo](https://github.com/darshan-technophile/f90m-deck) |
 | 🧊 **VOXEL MAYHEM** | Cyberpunk/GTA voxel sandbox in the browser — drivable cars, cops, missions, a whole neon city | [Play it](https://voxel-mayhem.vercel.app) |
-| 🏃 **CamStride** | 3D cardio endless runner controlled by real-time MediaPipe pose tracking (or keyboard) | Repo (private) |
+| 🏃 **CamStride** | 3D cardio endless runner controlled by real-time MediaPipe pose tracking (or keyboard) | [Play it](https://camstride.vercel.app) · Repo (private) |
 | 🚀 **Spacegame** | Steer a spaceship with your arms — MediaPipe pose estimation is the controller | [Play it](https://spacegame-cyan.vercel.app) · [Repo](https://github.com/darshan-technophile/spacegame) |
 | 🥊 **Boxing Game** | Punch the bags with your actual arms, tracked by MediaPipe | [Play it](https://boxing-game-beta.vercel.app) · [Repo](https://github.com/darshan-technophile/boxing-game) |
 | 🏐 **Neon Wall Ball** | AR browser game — draw neon targets on your webcam feed, then physically move to hit them and score | [Play it](https://neonwallball.vercel.app) · [Repo](https://github.com/darshan-technophile/neonwallball) |
