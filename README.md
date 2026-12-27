@@ -52,6 +52,7 @@ const darshan = {
 <a href="https://unwalled.vercel.app"><img src="./assets/card-unwalled.svg" width="49%" alt="Unwalled — music without paywalls"/></a>
 <a href="https://sightline-alpha-six.vercel.app"><img src="./assets/card-sightline.svg" width="49%" alt="Sightline — local P2P sharing"/></a>
 <a href="https://github.com/darshan-technophile/f90m-deck"><img src="./assets/card-f90mdeck.svg" width="49%" alt="F90M Deck — desk deck for the Jio F90M"/></a>
+<a href="https://github.com/darshan-technophile/f90m-sidescreen"><img src="./assets/card-sidescreen.svg" width="49%" alt="F90M SideScreen — Jio F90M as a second monitor for Linux"/></a>
 <a href="https://voxel-mayhem.vercel.app"><img src="./assets/card-voxel.svg" width="49%" alt="VOXEL MAYHEM — Neon City Chaos"/></a>
 <a href="https://camstride.vercel.app"><img src="./assets/card-camstride.svg" width="49%" alt="CamStride — 3D cardio runner controlled by MediaPipe pose tracking"/></a>
 <a href="https://spacegame-cyan.vercel.app"><img src="./assets/card-spacegame.svg" width="49%" alt="Spacegame — pose-controlled spaceship"/></a>
@@ -74,6 +75,7 @@ const darshan = {
 | 🎧 **Unwalled** | Music without paywalls — background play, downloads, playlist import. Android + Linux/Raspberry Pi | [Site](https://unwalled.vercel.app) · [Android](https://github.com/darshan-technophile/Unwalled-mobile) · [Desktop](https://github.com/darshan-technophile/unwalled) |
 | 🛰️ **Sightline** | Local P2P screen sharing, file sharing & messaging — no middleman | [Open it](https://sightline-alpha-six.vercel.app) · [Repo](https://github.com/darshan-technophile/sightline) |
 | 📟 **F90M Deck** | Desk deck for the Jio F90M (KaiOS/GerdaOS) — GIF drop from PC, live PC stats, shared todos, remote control | [Repo](https://github.com/darshan-technophile/f90m-deck) |
+| 🖥️ **F90M SideScreen** | Use the Jio F90M (GerdaOS) as a second monitor for any Linux PC — extend with draggable windows, mirror, keypad mouse control. Hardware-verified on the real phone | [Repo](https://github.com/darshan-technophile/f90m-sidescreen) |
 | 🧊 **VOXEL MAYHEM** | Cyberpunk/GTA voxel sandbox in the browser — drivable cars, cops, missions, a whole neon city | [Play it](https://voxel-mayhem.vercel.app) |
 | 🏃 **CamStride** | 3D cardio endless runner controlled by real-time MediaPipe pose tracking (or keyboard) | [Play it](https://camstride.vercel.app) · Repo (private) |
 | 🚀 **Spacegame** | Steer a spaceship with your arms — MediaPipe pose estimation is the controller | [Play it](https://spacegame-cyan.vercel.app) · [Repo](https://github.com/darshan-technophile/spacegame) |

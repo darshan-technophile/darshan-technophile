@@ -167,6 +167,8 @@ CARDS = [
      "Python · evdev · uinput · GTK", "#58a6ff", "#34d399", "pad", "● NEW"),
     ("card-f90mdeck.svg", "📟 F90M DECK", ["A desk deck for the Jio F90M —", "GIF drop, live PC stats,", "shared todos &amp; remote control."],
      "KaiOS · GerdaOS · Python", "#facc15", "#fb923c", "phone", "● NEW"),
+    ("card-sidescreen.svg", "🖥️ F90M SIDESCREEN", ["Your Jio F90M is now a second", "monitor for any Linux PC —", "extend, mirror, keypad mouse."],
+     "GerdaOS · Python · xrandr · ffmpeg", "#2ee6a8", "#22d3ee", "monitor", "● NEW"),
     ("card-bioverse.svg", "🧬 BIOVERSE HUB", ["NCERT Biology, Classes 10–12 —", "38 labelled 3D models, notes", "for all 37 chapters."],
      "React · 3D models · Smartboard Mode", "#34d399", "#a78bfa", "dna", "● CO-CREATED"),
     ("card-voxel.svg", "🧊 VOXEL MAYHEM", ["Neon City Chaos — a cyberpunk", "GTA-style voxel sandbox in", "the browser. Drive. Rampage."],
@@ -281,6 +283,14 @@ def motif(kind, a, b):
         return (f'<rect x="428" y="104" width="112" height="104" rx="52" fill="none" stroke="{a}" stroke-width="4"/>'
                 f'<path class="flow" d="M448 192 C 472 150, 496 168, 520 128" fill="none" stroke="{b}" stroke-width="3.5" stroke-dasharray="6 8" stroke-linecap="round"/>'
                 + trail)
+    if kind == "monitor":
+        return (f'<g class="float"><rect x="416" y="104" width="78" height="56" rx="8" fill="none" stroke="{a}" stroke-width="4"/>'
+                f'<rect x="426" y="114" width="58" height="36" rx="4" fill="{a}" opacity=".35"/>'
+                f'<path d="M455 160 v14 M438 178 h34" stroke="{a}" stroke-width="4" stroke-linecap="round"/>'
+                f'<path d="M500 128 h14" stroke="{b}" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 7"/>'
+                f'<rect x="520" y="100" width="34" height="66" rx="9" fill="none" stroke="{b}" stroke-width="4"/>'
+                f'<rect x="527" y="110" width="20" height="26" rx="3" fill="{b}" opacity=".8"/>'
+                f'<circle cx="537" cy="152" r="4" fill="{b}"/></g>')
     if kind == "phone":
         keys = "".join(f'<circle cx="{462+c*20}" cy="{168+r*17}" r="5" fill="{a if (r+c)%2==0 else b}"/>' for r in range(3) for c in range(3))
         return (f'<g class="float"><rect x="444" y="96" width="76" height="122" rx="14" fill="none" stroke="{a}" stroke-width="4"/>'
