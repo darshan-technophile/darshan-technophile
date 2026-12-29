@@ -23,7 +23,7 @@ def write(name, svg):
 def header():
     roles = [
         "agentic AI · LLMs · computer vision",
-        "Linux dev — systems tools &amp; input hacks",
+        "Linux dev — systems tools &amp; open source",
         "building agents, tools &amp; games",
         "17 · Grade 12 · Chennai, India",
     ]
@@ -164,7 +164,7 @@ CARDS = [
     ("card-kaiclaw.svg", "🦞 KAICLAW", ["An AI agent that lives on a", "keypad phone — voice, vision,", "schedules &amp; tools on KaiOS."],
      "KaiOS · ES5 · Cloudflare Workers AI", "#fb923c", "#ef4444", "claw", "● NEW"),
     ("card-stillpad.svg", "🖱️ STILLPAD", ["Your Magic Mouse, stationary —", "a full touchpad on Linux.", "Taps, swipes &amp; pinch zoom."],
-     "Python · evdev · uinput · GTK", "#58a6ff", "#34d399", "pad", "● NEW"),
+     "Python · Linux · GTK", "#58a6ff", "#34d399", "pad", "● NEW"),
     ("card-f90mdeck.svg", "📟 F90M DECK", ["A desk deck for the Jio F90M —", "GIF drop, live PC stats,", "shared todos &amp; remote control."],
      "KaiOS · GerdaOS · Python", "#facc15", "#fb923c", "phone", "● NEW"),
     ("card-sidescreen.svg", "🖥️ F90M SIDESCREEN", ["Your Jio F90M is now a second", "monitor for any Linux PC —", "extend, mirror, keypad mouse."],

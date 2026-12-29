@@ -42,7 +42,7 @@
 <text x="34" y="131" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="19" fill="#c9d1d9">a full touchpad on Linux.</text>
 <text x="34" y="158" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="19" fill="#c9d1d9">Taps, swipes &amp; pinch zoom.</text>
 
-  <text x="34" y="222" font-family="ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16.5" fill="#58a6ff">Python · evdev · uinput · GTK</text>
+  <text x="34" y="222" font-family="ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16.5" fill="#58a6ff">Python · Linux · GTK</text>
   <text x="526" y="44" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#34d399">● NEW</text>
 </g>
 <rect x="1.5" y="1.5" width="557" height="245" rx="16" fill="none" stroke="#30363d" stroke-width="2"/><rect class="border" x="1.5" y="1.5" width="557" height="245" rx="16" fill="none" stroke="url(#g)" stroke-width="2.5"/>

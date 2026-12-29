@@ -18,11 +18,13 @@
 
 ## 🧑‍💻 `$ whoami --verbose`
 
-I'm **Darshan Saravanan** — 17, Grade 12, based in **Chennai, India** 🇮🇳. I'm into **agentic AI, LLMs, computer vision and Linux development**. I build agent harnesses, vision systems that react to the real world, Linux tools at the input-driver level — and games you play with your whole body.
+I'm **Darshan Saravanan** — 17, Grade 12, based in **Chennai, India** 🇮🇳. I'm into **agentic AI, LLMs, computer vision and Linux development**. I build agent harnesses, vision systems that react to the real world, Linux systems tools — and games you play with your whole body.
 
 🏆 **Winner — Viksit Bharat Young Leaders Dialogue 2026**
+🏆 **Winner — MyBharat Budget Quest**
+🌍 **Lead mentor, Sybella Systems (Rwanda)** — mentoring students from across the African subcontinent
 🦞 **[KaiClaw](https://github.com/darshan-technophile/KaiClaw)** — an agentic AI harness with voice, vision, schedules & tools (yes, it runs on a keypad phone)
-🖱️ **[Stillpad](https://github.com/darshan-technophile/stillpad)** — Linux dev at the evdev/uinput level: Magic Mouse as a touchpad
+🖱️ **[Stillpad](https://github.com/darshan-technophile/stillpad)** — Magic Mouse as a stationary touchpad on Linux
 🧠 Core interests: **agentic AI, LLMs, computer vision & Linux dev** — especially where they meet accessibility
 🕹️ Also into voxel sandboxes, AR toys, pose estimation and anything that moves on screen
 
@@ -136,7 +138,7 @@ const darshan = {
 
 **Platforms & systems**
 
-<img src="https://img.shields.io/badge/Linux_Dev_(evdev%2Fuinput)-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Linux Dev (evdev/uinput)"/>
+<img src="https://img.shields.io/badge/Linux_Dev-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Linux Dev"/>
 <img src="https://img.shields.io/badge/Android-34d399?style=for-the-badge&labelColor=0d1117" alt="Android"/>
 <img src="https://img.shields.io/badge/WebRTC-58a6ff?style=for-the-badge&labelColor=0d1117" alt="WebRTC"/>
 <img src="https://img.shields.io/badge/Pose_Estimation-f472b6?style=for-the-badge&labelColor=0d1117" alt="Pose Estimation"/>
@@ -168,7 +170,7 @@ const darshan = {
 ## 🌱 Currently
 
 - 🦞 Building **agentic AI** systems — agent loops, tool use, voice & vision (**KaiClaw**)
-- 🐧 **Linux dev** — input drivers and systems tools (**Stillpad**)
+- 🐧 **Linux dev** — systems tools and open-source utilities (**Stillpad**)
 - 👁️ **Computer vision** — pose estimation, tracking, and AI that sees the real world
 - 🎓 Surviving Grade 12 while shipping side projects at unreasonable hours
 - 💬 Ask me about **agentic AI, LLMs, computer vision, or Linux dev**
